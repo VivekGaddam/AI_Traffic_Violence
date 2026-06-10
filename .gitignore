@@ -1,0 +1,46 @@
+# Virtual Environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset & Uploads
+uploads/
+data/
+datasets/
+static/
+# Model Weights
+
+*.pth
+*.ckpt
+weights/
+
+# Logs
+logs/
+*.log
+runs/
+
+# Environment Variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build Files
+build/
+dist/
+
+# Static Generated Files (optional)
+static/
